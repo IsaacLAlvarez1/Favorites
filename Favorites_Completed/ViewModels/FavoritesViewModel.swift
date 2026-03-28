@@ -39,6 +39,14 @@ class FavoritesViewModel : ObservableObject {
     func toggleFavoriteHobby(hobby: HobbyModel) {
         hobbyManager.toggleFavorite(items: &hobbies, targetItem: hobby)
     }
+
+    func filteredBooks(searchText: String) -> [BookModel] {
+        bookManager.filteredItems(items: books, searchText: searchText)
+    }
+
+    func toggleFavoriteBook(book: BookModel) {
+        bookManager.toggleFavorite(items: &books, targetItem: book)
+    }
     
     func clearAllFavorites() {
         cityManager.clearFavorites(items: &cities)
