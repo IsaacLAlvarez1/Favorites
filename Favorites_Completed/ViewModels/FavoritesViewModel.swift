@@ -4,7 +4,6 @@
 // Copyright © 2025 Auburn University.
 // All Rights Reserved.
 
-
 import Foundation
 import SwiftUI
 
@@ -51,11 +50,10 @@ class FavoritesViewModel : ObservableObject {
     func clearAllFavorites() {
         cityManager.clearFavorites(items: &cities)
         hobbyManager.clearFavorites(items: &hobbies)
+        bookManager.clearFavorites(items: &books)
     }
     
-    
 }
-
 
 let sampleCities: [CityModel] = [
 
@@ -69,7 +67,6 @@ let sampleCities: [CityModel] = [
     CityModel(id : 8, cityName: "Amsterdam", cityImage: "amsterdam", isFavorite: false),
     CityModel(id : 9, cityName: "Los Angeles", cityImage: "losangeles", isFavorite: false)
 ]
-
 
 let sampleHobbies: [HobbyModel] = [
     HobbyModel(id : 1, hobbyName: "Painting", hobbyIcon: "🎨", isFavorite: false),

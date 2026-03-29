@@ -4,7 +4,6 @@
 // Copyright © 2025 Auburn University.
 // All Rights Reserved.
 
-
 import SwiftUI
 
 struct SettingsView: View {

@@ -10,3 +10,4 @@ This is the Favorites application. Browse cities and hobbies in the Home tab. Ta
 Open the Settings tab to switch between light and dark mode or clear all your favorites instantly.
 
 # Favorites
+# Favorites

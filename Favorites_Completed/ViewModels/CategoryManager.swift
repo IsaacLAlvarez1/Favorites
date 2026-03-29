@@ -4,7 +4,6 @@
 // Copyright © 2025 Auburn University.
 // All Rights Reserved.
 
-
 import Foundation
 
 class CategoryManager<T: Favoritable> {
